@@ -1,6 +1,6 @@
 {
   "name": "@anyoauth/client",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "description": "AnyOAuth js SDK",
   "license": "MIT",
@@ -15,14 +15,17 @@
     "index.d.ts",
     "schema.json",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "sdk.json",
+    "browser.js",
+    "FRONTENDS.md"
   ],
   "engines": {
     "node": ">=22"
   },
   "scripts": {
     "typecheck": "tsc -p tsconfig.json",
-    "test": "node test/check.mjs"
+    "test": "node test/browser.mjs && node test/check.mjs"
   },
   "devDependencies": {
     "typescript": "^5.9.3"
